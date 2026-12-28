@@ -27,6 +27,7 @@
 | 名前 | できること |
 |---|---|
 | [auto-subtitle](https://github.com/tsujilab-ai/auto-subtitle) | 文字起こしの結果を、読みやすい長さの字幕（SRT・WebVTT）に整えます。 |
+| [book-recording](https://github.com/tsujilab-ai/book-recording) | 電子書籍のハイライトを Obsidian の読書ノートにまとめ、読書の記録を一覧にします。 |
 | [reload-all-tabs](https://github.com/tsujilab-ai/reload-all-tabs) | 開いているタブを、1 回のクリックでまとめて再読み込みする Chrome 拡張です。 |
 | [code-validator](https://github.com/TTMK7777/code-validator) | AI が書いたコードから、危ない書き方を見つける Python のツールです。 |
 | [pitch-shifter](https://github.com/TTMK7777/pitch-shifter) | 動画や音楽の音の高さだけを変える Chrome 拡張です。 |
